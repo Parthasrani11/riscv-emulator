@@ -1,0 +1,4 @@
+*.o
+*.bin
+decode
+shift_test
