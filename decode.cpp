@@ -2,7 +2,7 @@
 #include <iostream>
 
 int main() {
-   uint32_t inst = 0x00a30293;  // addi x5, x0, 10
+   uint32_t inst = 0x00330293;  // addi x5, x6, 3
 
     uint32_t opcode = inst & 0x7f;
     std::cout << "opcode = 0x" << std::hex << opcode << "\n";
@@ -13,4 +13,6 @@ int main() {
     uint32_t rs1 = (inst >> 15) & 0x1f;
     std::cout << "rs1 = " << std::dec << rs1 << "\n";
     std::cout << "funct3 = " << std::dec << funct3 << "\n";
+    uint32_t imm = (inst >> 20);
+    std::cout <<"imm = " << std::dec << imm << "\n";
 }
