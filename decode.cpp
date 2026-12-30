@@ -2,7 +2,7 @@
 #include <iostream>
 
 int main() {
-   uint32_t inst = 0x80030293;  // addi x5, x6, 3
+   uint32_t inst = 0x80030293;  // addi x5, x6, -2048
 
     uint32_t opcode = inst & 0x7f;
     std::cout << "opcode = 0x" << std::hex << opcode << "\n";
@@ -16,9 +16,9 @@ int main() {
     int32_t imm = (inst >> 20);
     if(imm>=2048){
         imm = imm-4096;
-         std::cout <<"imm = " << std::dec << imm << "\n";
+         
     }
-    else{
+   
          std::cout <<"imm = " << std::dec << imm << "\n";
-    }
+    
 }
